@@ -18,23 +18,37 @@ contact:
     url: https://www.linkedin.com/in/ivan-fernandez-rojo
 
 skills:
-  - Agentic Delivery
-  - Technical Agile Coaching
-  - Lean Product Development
-  - Software Architecture
-  - Behavior-Driven Development
-  - Extreme Programming
-  - Leadership
+  - name: Agentic Delivery
+    icon: fas fa-robot
+  - name: Technical Agile Coaching
+    icon: fas fa-chalkboard-user
+  - name: Lean Product Development
+    icon: fas fa-seedling
+  - name: Software Architecture
+    icon: fas fa-sitemap
+  - name: Behavior-Driven Development
+    icon: fas fa-comments
+  - name: Extreme Programming
+    icon: fas fa-code
+  - name: Leadership
+    icon: fas fa-users
 
+# "fill" is the length of the bar, in percent.
 languages:
   - name: Spanish
     level: Native
+    fill: 100
   - name: Basque
     level: Native
+    fill: 100
   - name: English
     level: C1
+    fill: 100
+  - name: French
+    level: Basic
+    fill: 25
 
-# Most recent first. Consecutive roles at one company share an entry.
+# Most recent first. Consecutive roles at one company share its heading.
 experience:
   - company: Skillwell
     roles:
