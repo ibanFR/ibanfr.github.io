@@ -1,5 +1,5 @@
 ---
-layout: cv
+layout: about
 permalink: /about/
 title: "About"
 excerpt: "Professional history of Iván Fernández, Director of Software Engineering."

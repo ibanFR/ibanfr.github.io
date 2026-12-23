@@ -60,13 +60,13 @@ layout: default
           {{ cv.about_me | markdownify }}
         </section>
 
-        {% include cv-section.html title="Eclipse Foundation" image="/assets/images/cv/eclipse-foundation.png" entries=cv.eclipse_foundation %}
-        {% include cv-section.html title="Samman Technical Coaching" image="/assets/images/cv/samman-technical-coaching.png" image_credit="Icon by Samman Technical Coaching, CC BY-SA 4.0" entries=cv.samman_technical_coaching %}
+        {% include about-section.html title="Eclipse Foundation" image="/assets/images/cv/eclipse-foundation.png" entries=cv.eclipse_foundation %}
+        {% include about-section.html title="Samman Technical Coaching" image="/assets/images/cv/samman-technical-coaching.png" image_credit="Icon by Samman Technical Coaching, CC BY-SA 4.0" entries=cv.samman_technical_coaching %}
         {% for job in cv.experience %}
-          {% include cv-section.html title=job.company image=job.image icon=job.icon entries=job.roles %}
+          {% include about-section.html title=job.company image=job.image icon=job.icon entries=job.roles %}
         {% endfor %}
         {% for place in cv.education %}
-          {% include cv-section.html title=place.school image=place.image icon=place.icon entries=place.courses %}
+          {% include about-section.html title=place.school image=place.image icon=place.icon entries=place.courses %}
         {% endfor %}
       </section>
     </div>
