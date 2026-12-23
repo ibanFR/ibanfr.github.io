@@ -92,72 +92,74 @@ languages:
     level: Basic
     fill: 25
 
-# Most recent first. Consecutive roles at one company share its heading.
+# Timeline sections, in page order. Every entry shows a single date: when it was published, started or finished.
+eclipse_foundation:
+  - title: Skillwell Simulate Case Study
+    url: https://jakarta.ee/case-studies/skillwell/
+    dates: Jul 2026
+    context: Jakarta EE
+    summary: How our team built an enterprise learning simulation platform on Jakarta EE.
+
+samman_technical_coaching:
+  - title: Semantic Release Learning Hour
+    url: https://sammancoaching.org/learning_hours/devops/semantic_release.html
+    dates: Dec 2025
+    context: Author
+    summary: Teaches semantic versioning and automated releases through a hands-on kata.
+
+# Most recent first. Each company is a section of its own.
 experience:
   - company: Skillwell
     roles:
       - title: Director of Software Engineering
-        dates: May 2022 – Present
+        dates: May 2022
         summary: >-
           Leads architecture from design to delivery and manages multiple development teams. Shapes product strategy and
           roadmap with business and product owners. Coaches and mentors across Development, UX, QA, Infrastructure and
           DevOps.
       - title: Lead Software Engineer
-        dates: Apr 2021 – May 2022
+        dates: Apr 2021
         summary: >-
           Led a team delivering new business functionality. Set engineering standards and best practices, and contributed
           to roadmap planning.
       - title: Senior Software Engineer
-        dates: Mar 2017 – Mar 2021
+        dates: Mar 2017
         summary: >-
           Designed and built the simulation platform full stack, with automated unit and integration tests and continuous
           integration.
   - company: Gfi Norte
     roles:
       - title: Analyst
-        dates: Jul 2015 – Mar 2017
+        dates: Jul 2015
         summary: >-
           Developed the procedure management engine for the Basque Government's public finance system, with test
           automation in FitNesse and Selenium.
   - company: SXR Software Designers
     roles:
       - title: Analyst & Programmer
-        dates: Oct 2012 – Jul 2015
+        dates: Oct 2012
         summary: >-
           Built energy-measurement and messaging systems, and maintained a refrigeration-monitoring application.
   - company: Bilbomatica
     roles:
       - title: Analyst & Programmer
-        dates: Sep 2008 – Oct 2012
+        dates: Sep 2008
         summary: >-
           Developed Java EE applications for the Basque Government, plus Metaposta, a digital mailbox and document
           strongbox.
   - company: CODICE Technologies
     roles:
       - title: Programmer & Tester
-        dates: Oct 2007 – Aug 2008
+        dates: Oct 2007
         summary: >-
           Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
           airports.
 
-selected_work:
-  - title: Semantic Release Learning Hour
-    url: https://sammancoaching.org/learning_hours/devops/semantic_release.html
-    context: Samman Technical Coaching · Author
-    summary: Teaches semantic versioning and automated releases through a hands-on kata.
-  - title: Skillwell Simulate case study
-    url: https://jakarta.ee/case-studies/skillwell/
-    context: Jakarta EE, Eclipse Foundation
-    summary: How our team built an enterprise learning simulation platform on Jakarta EE.
-  - title: Agile Development Model
-    url: https://ibanfr.github.io/agile-development-model/master/
-    context: Author
-    summary: Model for delivering product features iteratively, combining DDD, XP, Lean and BDD.
-
+# Newest first.
 education:
-  - title: Ingeniero Técnico en Informática de Sistemas
-    institution: University of the Basque Country (UPV/EHU)
-    dates: 2003 – 2007
   - title: Certificate in Advanced English (C1)
-    institution: Getxo Official Language School
-    dates: 2016 – 2017
+    context: Getxo Official Language School
+    dates: 2017
+  - title: Ingeniero Técnico en Informática de Sistemas
+    context: University of the Basque Country (UPV/EHU)
+    dates: 2007

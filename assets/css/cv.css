@@ -76,6 +76,7 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
 /* Collapsible parts: chevron at the right, turned when closed. */
 .cv summary {
   position: relative;
+  padding-right: 1.5em; /* room for the chevron */
   cursor: pointer;
   list-style: none;
 }
@@ -112,9 +113,7 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
   padding: 0 0 1.5em 1.25em;
 }
 
-ul.cv__timeline > li:last-child,
-ol.cv__timeline > li:last-child,
-.cv__timeline > ol:last-child > li:last-child {
+.cv__timeline li:last-child {
   padding-bottom: 0.25em;
 }
 
@@ -130,18 +129,7 @@ ol.cv__timeline > li:last-child,
   background: var(--cv-accent);
 }
 
-.cv__company {
-  margin: 0;
-  padding: 0 0 0.6em 1.47em; /* 1.25em of the entries, at this smaller font size */
-  color: var(--cv-accent);
-  font-size: 0.85em;
-  line-height: 1.3;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.cv__timeline li h3,
-.cv__timeline li h4 {
+.cv__timeline li h3 {
   margin: 0;
   font-size: 0.95em;
   line-height: 1.4;
@@ -260,6 +248,14 @@ other pages, and skills and languages move after the CV.
   .cv__profile {
     order: 1;
     padding: 0 1rem;
+  }
+}
+
+/* Long organization names stay on one line on a phone. */
+@media (max-width: 30em) {
+  .cv .cv__heading {
+    font-size: 0.85em;
+    letter-spacing: 0.04em;
   }
 }
 

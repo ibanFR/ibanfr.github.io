@@ -43,8 +43,11 @@ layout: default
             <header><h4 class="nav__title"><i class="fas fa-file-alt" aria-hidden="true"></i> On this page</h4></header>
             <ul class="toc__menu">
               <li><a href="#summary">Summary</a></li>
-              <li><a href="#experience">Experience</a></li>
-              <li><a href="#selected-work">Selected work</a></li>
+              <li><a href="#eclipse-foundation">Eclipse Foundation</a></li>
+              <li><a href="#samman-technical-coaching">Samman Technical Coaching</a></li>
+              {% for job in cv.experience %}
+                <li><a href="#{{ job.company | slugify }}">{{ job.company }}</a></li>
+              {% endfor %}
               <li><a href="#education">Education</a></li>
             </ul>
           </nav>
@@ -55,49 +58,12 @@ layout: default
           <p>{{ cv.summary }}</p>
         </section>
 
-        <details id="experience" class="cv__section" open>
-          <summary><h2 class="cv__heading"><i class="fas fa-fw fa-briefcase" aria-hidden="true"></i> Experience</h2></summary>
-          <div class="cv__timeline">
-            {% for job in cv.experience %}
-              <h3 class="cv__company">{{ job.company }}</h3>
-              <ol>
-                {% for role in job.roles %}
-                  <li>
-                    <h4>{{ role.title }}</h4>
-                    <span class="cv__dates"><i class="far fa-calendar" aria-hidden="true"></i> {{ role.dates }}</span>
-                    <p>{{ role.summary }}</p>
-                  </li>
-                {% endfor %}
-              </ol>
-            {% endfor %}
-          </div>
-        </details>
-
-        <details id="selected-work" class="cv__section" open>
-          <summary><h2 class="cv__heading"><i class="fas fa-fw fa-star" aria-hidden="true"></i> Selected work</h2></summary>
-          <ul class="cv__timeline">
-            {% for work in cv.selected_work %}
-              <li>
-                <h3><a href="{{ work.url }}">{{ work.title }}</a></h3>
-                <p class="cv__muted">{{ work.context }}</p>
-                <p>{{ work.summary }}</p>
-              </li>
-            {% endfor %}
-          </ul>
-        </details>
-
-        <details id="education" class="cv__section" open>
-          <summary><h2 class="cv__heading"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Education</h2></summary>
-          <ol class="cv__timeline">
-            {% for course in cv.education %}
-              <li>
-                <h3>{{ course.title }}</h3>
-                <span class="cv__dates"><i class="far fa-calendar" aria-hidden="true"></i> {{ course.dates }}</span>
-                <p class="cv__muted">{{ course.institution }}</p>
-              </li>
-            {% endfor %}
-          </ol>
-        </details>
+        {% include cv-section.html title="Eclipse Foundation" icon="fa-code-branch" entries=cv.eclipse_foundation %}
+        {% include cv-section.html title="Samman Technical Coaching" icon="fa-chalkboard-user" entries=cv.samman_technical_coaching %}
+        {% for job in cv.experience %}
+          {% include cv-section.html title=job.company icon="fa-briefcase" entries=job.roles %}
+        {% endfor %}
+        {% include cv-section.html title="Education" icon="fa-graduation-cap" entries=cv.education %}
       </section>
     </div>
   </article>
