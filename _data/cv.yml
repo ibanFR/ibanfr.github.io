@@ -8,20 +8,64 @@ summary: >-
   learning and improving.
 
 skills:
-  - name: Agentic Delivery
-    icon: fas fa-robot
+  - name: Agentic Software Development
+    entries:
+      - name: Harness Engineering
+        icon: fas fa-sliders
+      - name: Agent Loops
+        icon: fas fa-rotate
+      - name: Agent Skills
+        icon: fas fa-wand-magic-sparkles
+      - name: MCP
+        icon: fas fa-plug
   - name: Technical Agile Coaching
-    icon: fas fa-chalkboard-user
+    entries:
+      - name: Test-Driven Development
+        icon: fas fa-vial
+      - name: Pair Programming
+        icon: fas fa-user-group
+      - name: Continuous Delivery
+        icon: fas fa-rocket
+      - name: Mob Programming
+        icon: fas fa-people-group
+      - name: Learning Hours
+        icon: fas fa-chalkboard-user
   - name: Lean Product Development
-    icon: fas fa-seedling
+    entries:
+      - name: User Story Mapping
+        icon: fas fa-map
+      - name: Value Definition
+        icon: fas fa-gem
   - name: Software Architecture
-    icon: fas fa-sitemap
+    entries:
+      - name: Domain-Driven Design
+        icon: fas fa-cubes
+      - name: C4 Model
+        icon: fas fa-sitemap
   - name: Behavior-Driven Development
-    icon: fas fa-comments
+    entries:
+      - name: Discovery
+        icon: fas fa-magnifying-glass
+      - name: Formulation
+        icon: fas fa-pen-to-square
+      - name: Acceptance Test Automation
+        icon: fas fa-list-check
   - name: Extreme Programming
-    icon: fas fa-code
+    entries:
+      - name: Refactoring
+        icon: fas fa-recycle
+      - name: Iteration Planning
+        icon: fas fa-calendar-days
+      - name: Feature Flags
+        icon: fas fa-flag
   - name: Leadership
-    icon: fas fa-users
+    entries:
+      - name: Mentoring
+        icon: fas fa-seedling
+      - name: Product Strategy and Roadmap
+        icon: fas fa-route
+      - name: Engineering Standards
+        icon: fas fa-ruler-combined
 
 # "fill" is the length of the bar, in percent.
 languages:

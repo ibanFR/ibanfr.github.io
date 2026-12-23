@@ -6,7 +6,6 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
 */
 .cv {
   --cv-accent: #2f7d95;
-  --cv-tint: #eaf2f4;
   --cv-line: #dfe3e5;
   --cv-muted: #646769;
 }
@@ -172,25 +171,26 @@ ol.cv__timeline > li:last-child,
   margin-top: 1.5em;
 }
 
-.cv__rows li {
+.cv__profile .cv__group {
+  margin: 1em 0 0.2em;
+  font-size: 0.8em;
+  line-height: 1.4;
+}
+
+.cv__profile .cv__skills {
+  padding-left: 0.75em;
+}
+
+.cv__skills li {
   display: flex;
   align-items: baseline;
-  gap: 0.6em;
-  padding: 0.45em 0.25em;
-  border-bottom: 1px solid var(--cv-line);
+  gap: 0.5em;
+  padding: 0.15em 0;
 }
 
-.cv__rows i {
+.cv__skills i {
   flex: none;
   color: var(--cv-accent);
-}
-
-.cv__rows--highlight li {
-  transition: background-color 0.2s ease;
-}
-
-.cv__rows--highlight li:hover {
-  background: var(--cv-tint);
 }
 
 .cv__languages li {
@@ -261,19 +261,13 @@ other pages, and skills and languages move after the CV.
 }
 
 /*
-With skills and languages the sidebar is taller than most windows, where the
-theme would give it a scrollbar of its own. Let it scroll with the page
-instead, and keep it in view only in windows tall enough to show all of it.
+With skills and languages the sidebar is taller than any usual window, where
+the theme would give it a scrollbar of its own. Let it scroll with the page.
 */
 @media (min-width: 64em) {
   .cv .sidebar.sticky {
+    position: static;
     max-height: none;
     overflow-y: visible;
-  }
-}
-
-@media (min-width: 64em) and (max-height: 69.99em) {
-  .cv .sidebar.sticky {
-    position: static;
   }
 }

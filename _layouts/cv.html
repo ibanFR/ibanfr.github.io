@@ -9,11 +9,14 @@ layout: default
 
     <div class="cv__profile">
       <h2 class="nav__sub-title">Skills</h2>
-      <ul class="cv__rows cv__rows--highlight">
-        {% for skill in cv.skills %}
-          <li><i class="fa-fw {{ skill.icon }}" aria-hidden="true"></i> <span>{{ skill.name }}</span></li>
-        {% endfor %}
-      </ul>
+      {% for group in cv.skills %}
+        <h3 class="cv__group">{{ group.name }}</h3>
+        <ul class="cv__skills">
+          {% for skill in group.entries %}
+            <li><i class="fa-fw {{ skill.icon }}" aria-hidden="true"></i> <span>{{ skill.name }}</span></li>
+          {% endfor %}
+        </ul>
+      {% endfor %}
 
       <h2 class="nav__sub-title">Languages</h2>
       <ul class="cv__languages">
