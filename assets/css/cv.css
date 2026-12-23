@@ -55,6 +55,9 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
 }
 
 .cv .cv__heading {
+  display: flex; /* a long name wraps beside its icon, not below it */
+  gap: 0.3em;
+  align-items: center;
   margin: 0;
   padding: 0;
   border: 0;
@@ -70,12 +73,12 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
 
 /* An organization's own logo, as wide as the fa-fw icons. */
 .cv__heading img {
+  flex: none;
   width: 1.25em;
   height: 1.25em;
   margin-right: 0.25em;
   object-fit: contain; /* a wide logo keeps its proportions */
   border-radius: 3px;
-  vertical-align: -0.25em;
 }
 
 .cv__section > p {

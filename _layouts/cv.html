@@ -48,7 +48,9 @@ layout: default
               {% for job in cv.experience %}
                 <li><a href="#{{ job.company | slugify }}">{{ job.company }}</a></li>
               {% endfor %}
-              <li><a href="#education">Education</a></li>
+              {% for place in cv.education %}
+                <li><a href="#{{ place.school | slugify }}">{{ place.school }}</a></li>
+              {% endfor %}
             </ul>
           </nav>
         </aside>
@@ -63,7 +65,9 @@ layout: default
         {% for job in cv.experience %}
           {% include cv-section.html title=job.company image=job.image icon=job.icon entries=job.roles %}
         {% endfor %}
-        {% include cv-section.html title="Education" icon="fa-graduation-cap" entries=cv.education %}
+        {% for place in cv.education %}
+          {% include cv-section.html title=place.school image=place.image icon=place.icon entries=place.courses %}
+        {% endfor %}
       </section>
     </div>
   </article>

@@ -101,7 +101,7 @@ languages:
     level: Basic
     fill: 25
 
-# Timeline sections, in page order. Published work shows the month it came out; roles and education show a range.
+# Timeline sections, in page order. Roles show a range; published work and education show when it came out or finished.
 eclipse_foundation:
   - title: Skillwell Simulate Case Study
     url: https://jakarta.ee/case-studies/skillwell/
@@ -116,7 +116,7 @@ samman_technical_coaching:
     context: Author
     summary: Teaches semantic versioning and automated releases through a hands-on kata.
 
-# Most recent first. Each company is a section of its own, with either its logo (image) or a Font Awesome icon.
+# Most recent first. Each company is a section of its own, with its logo (image) or a Font Awesome icon (icon).
 experience:
   - company: Skillwell
     image: /assets/images/cv/skillwell.png
@@ -145,7 +145,7 @@ experience:
         summary: >-
           Developed the procedure management engine for the Basque Government's public finance system, with test
           automation in FitNesse and Selenium.
-  - company: SXR Software Designers
+  - company: SXR Software
     image: /assets/images/cv/sxr-software-designers.jpg
     roles:
       - title: Senior Software Engineer
@@ -169,11 +169,20 @@ experience:
           Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
           airports.
 
-# Newest first.
+# In page order. Each school is a section of its own, like the companies, with its newest qualification first.
 education:
-  - title: Certificate in Advanced English (C1)
-    context: Getxo Official Language School
-    dates: 2016 – 2017
-  - title: Ingeniero Técnico en Informática de Sistemas
-    context: University of the Basque Country (UPV/EHU)
-    dates: 2003 – 2007
+  - school: University of the Basque Country
+    image: /assets/images/cv/university-of-the-basque-country.png
+    courses:
+      - title: Ingeniero Técnico en Informática de Sistemas
+        dates: Jun 2007
+        context: UPV/EHU
+  - school: Official School of Languages
+    image: /assets/images/cv/heoi.png
+    courses:
+      - title: C1 Certificate in Basque Language
+        dates: Jun 2020
+        context: HEOI Getxo
+      - title: C1 Certificate in Advanced English
+        dates: Jun 2017
+        context: HEOI Getxo
