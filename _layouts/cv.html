@@ -42,7 +42,7 @@ layout: default
           <nav class="toc" aria-label="Table of contents">
             <header><h4 class="nav__title"><i class="fas fa-file-alt" aria-hidden="true"></i> On this page</h4></header>
             <ul class="toc__menu">
-              <li><a href="#summary">Summary</a></li>
+              <li><a href="#about-me">About me</a></li>
               <li><a href="#eclipse-foundation">Eclipse Foundation</a></li>
               <li><a href="#samman-technical-coaching">Samman Technical Coaching</a></li>
               {% for job in cv.experience %}
@@ -53,15 +53,15 @@ layout: default
           </nav>
         </aside>
 
-        <section id="summary" class="cv__section">
-          <h2 class="cv__heading"><i class="fas fa-fw fa-user" aria-hidden="true"></i> Summary</h2>
-          <p>{{ cv.summary }}</p>
+        <section id="about-me" class="cv__section">
+          <h2 class="cv__heading"><i class="fas fa-fw fa-user" aria-hidden="true"></i> About me</h2>
+          {{ cv.about_me | markdownify }}
         </section>
 
-        {% include cv-section.html title="Eclipse Foundation" icon="fa-code-branch" entries=cv.eclipse_foundation %}
-        {% include cv-section.html title="Samman Technical Coaching" icon="fa-chalkboard-user" entries=cv.samman_technical_coaching %}
+        {% include cv-section.html title="Eclipse Foundation" image="/assets/images/cv/eclipse-foundation.png" entries=cv.eclipse_foundation %}
+        {% include cv-section.html title="Samman Technical Coaching" image="/assets/images/cv/samman-technical-coaching.png" image_credit="Icon by Samman Technical Coaching, CC BY-SA 4.0" entries=cv.samman_technical_coaching %}
         {% for job in cv.experience %}
-          {% include cv-section.html title=job.company icon="fa-briefcase" entries=job.roles %}
+          {% include cv-section.html title=job.company image=job.image icon=job.icon entries=job.roles %}
         {% endfor %}
         {% include cv-section.html title="Education" icon="fa-graduation-cap" entries=cv.education %}
       </section>

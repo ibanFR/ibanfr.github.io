@@ -1,11 +1,20 @@
 # Content of the /cv/ page, rendered by _layouts/cv.html.
 name: Iván Fernández Rojo
-role: Director of Software Engineering
+role: Software Engineer and Technical Coach
 
-summary: >-
-  Software engineering director, building software since 2007. I lead teams that deliver well-architected products
-  through Domain-Driven Design, Behavior-Driven Development and Extreme Programming, and I coach engineers to keep
-  learning and improving.
+# Markdown, one paragraph per block.
+about_me: |
+  I’m a passionate Software Engineer with hands-on experience in software development since 2007, specializing in
+  Software Architecture, Behavior-Driven Development (BDD), Domain-Driven Design (DDD), Test-Driven Development (TDD)
+  and Continuous Delivery.
+
+  Throughout my career, I’ve had the opportunity to shape and drive impactful software solutions. My expertise lies in
+  leveraging the Jakarta EE tech stack to architect and deliver robust, scalable software systems that meet business
+  objectives and exceed client expectations.
+
+  I’m deeply committed to fostering an environment of continuous learning and creative thinking, where teams can
+  innovate and explore new possibilities. I believe in empowering individuals to unleash their full potential and
+  achieve collective success.
 
 skills:
   - name: Leadership
@@ -92,7 +101,7 @@ languages:
     level: Basic
     fill: 25
 
-# Timeline sections, in page order. Every entry shows a single date: when it was published, started or finished.
+# Timeline sections, in page order. Published work shows the month it came out; roles and education show a range.
 eclipse_foundation:
   - title: Skillwell Simulate Case Study
     url: https://jakarta.ee/case-studies/skillwell/
@@ -107,50 +116,55 @@ samman_technical_coaching:
     context: Author
     summary: Teaches semantic versioning and automated releases through a hands-on kata.
 
-# Most recent first. Each company is a section of its own.
+# Most recent first. Each company is a section of its own, with either its logo (image) or a Font Awesome icon.
 experience:
   - company: Skillwell
+    image: /assets/images/cv/skillwell.png
     roles:
       - title: Director of Software Engineering
-        dates: May 2022
+        dates: May 2022 – Present
         summary: >-
           Leads architecture from design to delivery and manages multiple development teams. Shapes product strategy and
           roadmap with business and product owners. Coaches and mentors across Development, UX, QA, Infrastructure and
           DevOps.
       - title: Lead Software Engineer
-        dates: Apr 2021
+        dates: Apr 2021 – May 2022
         summary: >-
           Led a team delivering new business functionality. Set engineering standards and best practices, and contributed
           to roadmap planning.
       - title: Senior Software Engineer
-        dates: Mar 2017
+        dates: Mar 2017 – Mar 2021
         summary: >-
           Designed and built the simulation platform full stack, with automated unit and integration tests and continuous
           integration.
   - company: Gfi Norte
+    image: /assets/images/cv/gfi-norte.png
     roles:
-      - title: Analyst
-        dates: Jul 2015
+      - title: Senior Software Engineer
+        dates: Jul 2015 – Mar 2017
         summary: >-
           Developed the procedure management engine for the Basque Government's public finance system, with test
           automation in FitNesse and Selenium.
   - company: SXR Software Designers
+    image: /assets/images/cv/sxr-software-designers.jpg
     roles:
-      - title: Analyst & Programmer
-        dates: Oct 2012
+      - title: Senior Software Engineer
+        dates: Oct 2012 – Jul 2015
         summary: >-
           Built energy-measurement and messaging systems, and maintained a refrigeration-monitoring application.
   - company: Bilbomatica
+    image: /assets/images/cv/bilbomatica.png
     roles:
-      - title: Analyst & Programmer
-        dates: Sep 2008
+      - title: Software Engineer
+        dates: Sep 2008 – Oct 2012
         summary: >-
           Developed Java EE applications for the Basque Government, plus Metaposta, a digital mailbox and document
           strongbox.
   - company: CODICE Technologies
+    image: /assets/images/cv/codice-technologies.jpg
     roles:
       - title: Programmer & Tester
-        dates: Oct 2007
+        dates: Oct 2007 – Aug 2008
         summary: >-
           Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
           airports.
@@ -159,7 +173,7 @@ experience:
 education:
   - title: Certificate in Advanced English (C1)
     context: Getxo Official Language School
-    dates: 2017
+    dates: 2016 – 2017
   - title: Ingeniero Técnico en Informática de Sistemas
     context: University of the Basque Country (UPV/EHU)
-    dates: 2007
+    dates: 2003 – 2007

@@ -1,9 +1,11 @@
 {%- comment -%}
 One collapsible section of the /cv/ page, with its own timeline.
-Parameters: title, icon (Font Awesome class), entries (a list from _data/cv.yml).
+Parameters: title, entries (a list from _data/cv.yml), and either icon (Font
+Awesome class) or image (path of a logo, ideally square) with an optional
+image_credit.
 {%- endcomment -%}
 <details id="{{ include.title | slugify }}" class="cv__section" open>
-  <summary><h2 class="cv__heading"><i class="fas fa-fw {{ include.icon }}" aria-hidden="true"></i> {{ include.title }}</h2></summary>
+  <summary><h2 class="cv__heading">{% if include.image %}<img src="{{ include.image | relative_url }}" alt=""{% if include.image_credit %} title="{{ include.image_credit }}"{% endif %}>{% else %}<i class="fas fa-fw {{ include.icon }}" aria-hidden="true"></i>{% endif %} {{ include.title }}</h2></summary>
   <ol class="cv__timeline">
     {% for entry in include.entries %}
       <li>

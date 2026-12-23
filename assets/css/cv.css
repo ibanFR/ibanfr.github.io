@@ -68,6 +68,16 @@ the theme's own. Colors mirror its default skin: text #3d4144, link/accent
   color: var(--cv-accent);
 }
 
+/* An organization's own logo, as wide as the fa-fw icons. */
+.cv__heading img {
+  width: 1.25em;
+  height: 1.25em;
+  margin-right: 0.25em;
+  object-fit: contain; /* a wide logo keeps its proportions */
+  border-radius: 3px;
+  vertical-align: -0.25em;
+}
+
 .cv__section > p {
   margin: 0.75em 0 0;
   font-size: 0.9em;
