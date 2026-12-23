@@ -12,10 +12,10 @@ skills:
     entries:
       - name: Strategic Alignment
         icon: fas fa-compass
-      - name: Tactical Execution
-        icon: fas fa-chess-knight
       - name: Risk & Governance
         icon: fas fa-scale-balanced
+      - name: Budgeting & Resource Allocation
+        icon: fas fa-coins
       - name: Team Topologies
         icon: fas fa-users-gear
       - name: Mentoring
@@ -24,10 +24,10 @@ skills:
     entries:
       - name: Harness Engineering
         icon: fas fa-sliders
+      - name: Progressive Disclosure
+        icon: fas fa-layer-group
       - name: Agent Loops
         icon: fas fa-rotate
-      - name: Agent Skills
-        icon: fas fa-wand-magic-sparkles
       - name: MCP
         icon: fas fa-plug
   - name: Technical Coaching
@@ -50,7 +50,7 @@ skills:
         icon: fas fa-arrow-trend-up
   - name: Behavior-Driven Development
     entries:
-      - name: Example Mapping
+      - name: Requirement Workshops
         icon: fas fa-note-sticky
       - name: Formulation
         icon: fas fa-pen-to-square
@@ -62,11 +62,11 @@ skills:
         icon: fas fa-cubes
       - name: Microservices
         icon: fas fa-circle-nodes
-      - name: C4 Model
+      - name: Domain Modelling
         icon: fas fa-sitemap
-      - name: ADRs
+      - name: Architecture Decision Records
         icon: fas fa-file-lines
-      - name: Engineering Standards
+      - name: Coding Standards
         icon: fas fa-ruler-combined
   - name: Extreme Programming
     entries:
