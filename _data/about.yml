@@ -119,7 +119,7 @@ samman_technical_coaching:
 # Most recent first. Each company is a section of its own, with its logo (image) or a Font Awesome icon (icon).
 experience:
   - company: Skillwell
-    image: /assets/images/cv/skillwell.png
+    image: /assets/images/about/skillwell.png
     roles:
       - title: Director of Software Engineering
         dates: May 2022 – Present
@@ -138,7 +138,7 @@ experience:
           Designed and built the simulation platform full stack, with automated unit and integration tests and continuous
           integration.
   - company: Gfi Norte
-    image: /assets/images/cv/gfi-norte.png
+    image: /assets/images/about/gfi-norte.png
     roles:
       - title: Senior Software Engineer
         dates: Jul 2015 – Mar 2017
@@ -146,14 +146,14 @@ experience:
           Developed the procedure management engine for the Basque Government's public finance system, with test
           automation in FitNesse and Selenium.
   - company: SXR Software
-    image: /assets/images/cv/sxr-software-designers.jpg
+    image: /assets/images/about/sxr-software-designers.jpg
     roles:
       - title: Senior Software Engineer
         dates: Oct 2012 – Jul 2015
         summary: >-
           Built energy-measurement and messaging systems, and maintained a refrigeration-monitoring application.
   - company: Bilbomatica
-    image: /assets/images/cv/bilbomatica.png
+    image: /assets/images/about/bilbomatica.png
     roles:
       - title: Software Engineer
         dates: Sep 2008 – Oct 2012
@@ -161,7 +161,7 @@ experience:
           Developed Java EE applications for the Basque Government, plus Metaposta, a digital mailbox and document
           strongbox.
   - company: CODICE Technologies
-    image: /assets/images/cv/codice-technologies.jpg
+    image: /assets/images/about/codice-technologies.jpg
     roles:
       - title: QA Engineer
         dates: Oct 2007 – Aug 2008
@@ -172,13 +172,13 @@ experience:
 # In page order. Each school is a section of its own, like the companies, with its newest qualification first.
 education:
   - school: University of the Basque Country
-    image: /assets/images/cv/university-of-the-basque-country.png
+    image: /assets/images/about/university-of-the-basque-country.png
     courses:
       - title: Ingeniero Técnico en Informática de Sistemas
         dates: Jun 2007
         context: UPV/EHU
   - school: Official School of Languages
-    image: /assets/images/cv/heoi.png
+    image: /assets/images/about/heoi.png
     courses:
       - title: C1 Certificate in Basque Language
         dates: Jun 2020
