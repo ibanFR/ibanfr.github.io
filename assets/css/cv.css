@@ -259,3 +259,21 @@ other pages, and skills and languages move after the CV.
     padding: 0 1rem;
   }
 }
+
+/*
+With skills and languages the sidebar is taller than most windows, where the
+theme would give it a scrollbar of its own. Let it scroll with the page
+instead, and keep it in view only in windows tall enough to show all of it.
+*/
+@media (min-width: 64em) {
+  .cv .sidebar.sticky {
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (min-width: 64em) and (max-height: 69.99em) {
+  .cv .sidebar.sticky {
+    position: static;
+  }
+}
