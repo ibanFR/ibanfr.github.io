@@ -1,0 +1,201 @@
+/*
+Styles for the /cv/ page (_layouts/cv.html). Loaded only by that layout, from
+_includes/head.html. Colors mirror the theme's default skin: text #3d4144,
+link/accent #2f7d95, border #f2f3f3.
+*/
+.cv {
+  display: grid;
+  gap: 2em;
+  max-width: 1280px;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+
+/* The theme clears #main with ::after, which would become an extra grid item. */
+.cv::after {
+  content: none;
+}
+
+.cv ul,
+.cv ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cv__profile,
+.cv__menu {
+  font-size: 0.8em;
+}
+
+.cv__profile h2,
+.cv__menu h2 {
+  margin: 1.5em 0 0.5em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #d5d8da;
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cv__photo {
+  display: block;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cv__list li {
+  margin-bottom: 0.4em;
+}
+
+.cv__muted,
+.cv__dates,
+.cv__role {
+  color: #646769;
+}
+
+.cv__name {
+  margin: 0;
+}
+
+.cv__role {
+  margin: 0.25em 0 0;
+  font-size: 1.1em;
+}
+
+.cv__body section,
+.cv__body details {
+  margin-top: 2em;
+  scroll-margin-top: 1em;
+}
+
+.cv__heading {
+  margin: 0;
+  padding-bottom: 0.25em;
+  border-bottom: 2px solid #2f7d95;
+  font-size: 1.25em;
+}
+
+.cv__body section p {
+  margin: 0.75em 0 0;
+  font-size: 0.9em;
+}
+
+/* Collapsible section: chevron at the right of the heading, turned when closed. */
+.cv summary {
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cv summary::-webkit-details-marker {
+  display: none;
+}
+
+.cv summary::after {
+  content: "";
+  position: absolute;
+  top: 0.5em;
+  right: 0.4em;
+  width: 0.5em;
+  height: 0.5em;
+  border: solid #2f7d95;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.cv details:not([open]) summary::after {
+  transform: rotate(-45deg);
+}
+
+.cv__company {
+  margin: 1.25em 0 0;
+  font-size: 1.05em;
+}
+
+/* Timeline: a vertical line with one dot per entry. */
+.cv .cv__timeline {
+  margin: 0.75em 0 0 0.4em;
+  border-left: 2px solid #d5d8da;
+}
+
+.cv__timeline li {
+  position: relative;
+  margin: 0;
+  padding: 0 0 1.25em 1.25em;
+}
+
+.cv__timeline li:last-child {
+  padding-bottom: 0.25em;
+}
+
+.cv__timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.35em;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #2f7d95;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.cv__entry {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1em;
+}
+
+.cv__entry h3,
+.cv__entry h4 {
+  margin: 0;
+  font-size: 0.95em;
+}
+
+.cv__dates {
+  font-size: 0.8em;
+}
+
+.cv__timeline p {
+  margin: 0.25em 0 0;
+  font-size: 0.85em;
+}
+
+@media (max-width: 63.99em) {
+  .cv__menu {
+    display: none;
+  }
+}
+
+/* Phones read the CV first, then the profile; wider screens put it on the left. */
+@media (max-width: 47.99em) {
+  .cv__entry {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 48em) {
+  .cv {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
+  .cv__profile {
+    order: -1;
+  }
+}
+
+@media (min-width: 64em) {
+  .cv {
+    grid-template-columns: 220px minmax(0, 1fr) 160px;
+  }
+
+  .cv__menu {
+    position: sticky;
+    top: 1em;
+    align-self: start;
+  }
+}

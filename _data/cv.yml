@@ -1,0 +1,105 @@
+# Content of the /cv/ page, rendered by _layouts/cv.html.
+name: Iván Fernández Rojo
+role: Director of Software Engineering
+
+summary: >-
+  Software engineering director, building software since 2007. I lead teams that deliver well-architected products
+  through Domain-Driven Design, Behavior-Driven Development and Extreme Programming, and I coach engineers to keep
+  learning and improving.
+
+contact:
+  - label: Getxo, Spain
+    icon: fas fa-location-dot
+  - label: ibanFR
+    icon: fab fa-github
+    url: https://www.github.com/ibanFR
+  - label: ivan-fernandez-rojo
+    icon: fab fa-linkedin
+    url: https://www.linkedin.com/in/ivan-fernandez-rojo
+
+skills:
+  - Agentic Delivery
+  - Technical Agile Coaching
+  - Lean Product Development
+  - Software Architecture
+  - Behavior-Driven Development
+  - Extreme Programming
+  - Leadership
+
+languages:
+  - name: Spanish
+    level: Native
+  - name: Basque
+    level: Native
+  - name: English
+    level: C1
+
+# Most recent first. Consecutive roles at one company share an entry.
+experience:
+  - company: Skillwell
+    roles:
+      - title: Director of Software Engineering
+        dates: May 2022 – Present
+        summary: >-
+          Leads architecture from design to delivery and manages multiple development teams. Shapes product strategy and
+          roadmap with business and product owners. Coaches and mentors across Development, UX, QA, Infrastructure and
+          DevOps.
+      - title: Lead Software Engineer
+        dates: Apr 2021 – May 2022
+        summary: >-
+          Led a team delivering new business functionality. Set engineering standards and best practices, and contributed
+          to roadmap planning.
+      - title: Senior Software Engineer
+        dates: Mar 2017 – Mar 2021
+        summary: >-
+          Designed and built the simulation platform full stack, with automated unit and integration tests and continuous
+          integration.
+  - company: Gfi Norte
+    roles:
+      - title: Analyst
+        dates: Jul 2015 – Mar 2017
+        summary: >-
+          Developed the procedure management engine for the Basque Government's public finance system, with test
+          automation in FitNesse and Selenium.
+  - company: SXR Software Designers
+    roles:
+      - title: Analyst & Programmer
+        dates: Oct 2012 – Jul 2015
+        summary: >-
+          Built energy-measurement and messaging systems, and maintained a refrigeration-monitoring application.
+  - company: Bilbomatica
+    roles:
+      - title: Analyst & Programmer
+        dates: Sep 2008 – Oct 2012
+        summary: >-
+          Developed Java EE applications for the Basque Government, plus Metaposta, a digital mailbox and document
+          strongbox.
+  - company: CODICE Technologies
+    roles:
+      - title: Programmer & Tester
+        dates: Oct 2007 – Aug 2008
+        summary: >-
+          Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
+          airports.
+
+selected_work:
+  - title: Semantic Release Learning Hour
+    url: https://sammancoaching.org/learning_hours/devops/semantic_release.html
+    context: Samman Technical Coaching · Author
+    summary: Teaches semantic versioning and automated releases through a hands-on kata.
+  - title: Skillwell Simulate case study
+    url: https://jakarta.ee/case-studies/skillwell/
+    context: Jakarta EE, Eclipse Foundation
+    summary: How our team built an enterprise learning simulation platform on Jakarta EE.
+  - title: Agile Development Model
+    url: https://ibanfr.github.io/agile-development-model/master/
+    context: Author
+    summary: Model for delivering product features iteratively, combining DDD, XP, Lean and BDD.
+
+education:
+  - title: Ingeniero Técnico en Informática de Sistemas
+    institution: University of the Basque Country (UPV/EHU)
+    dates: 2003 – 2007
+  - title: Certificate in Advanced English (C1)
+    institution: Getxo Official Language School
+    dates: 2016 – 2017

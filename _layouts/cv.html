@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{%- assign cv = site.data.cv -%}
+
+<div id="main" role="main" class="cv">
+  <article class="cv__body">
+    <header>
+      <h1 id="page-title" class="cv__name">{{ cv.name }}</h1>
+      <p class="cv__role">{{ cv.role }}</p>
+    </header>
+
+    <section id="summary">
+      <h2 class="cv__heading">Summary</h2>
+      <p>{{ cv.summary }}</p>
+    </section>
+
+    <details id="experience" open>
+      <summary><h2 class="cv__heading"><i class="fas fa-fw fa-briefcase" aria-hidden="true"></i> Experience</h2></summary>
+      {% for job in cv.experience %}
+        <h3 class="cv__company">{{ job.company }}</h3>
+        <ol class="cv__timeline">
+          {% for role in job.roles %}
+            <li>
+              <div class="cv__entry"><h4>{{ role.title }}</h4><span class="cv__dates">{{ role.dates }}</span></div>
+              <p>{{ role.summary }}</p>
+            </li>
+          {% endfor %}
+        </ol>
+      {% endfor %}
+    </details>
+
+    <details id="selected-work" open>
+      <summary><h2 class="cv__heading"><i class="fas fa-fw fa-star" aria-hidden="true"></i> Selected work</h2></summary>
+      <ul class="cv__timeline">
+        {% for work in cv.selected_work %}
+          <li>
+            <div class="cv__entry"><h3><a href="{{ work.url }}">{{ work.title }}</a></h3></div>
+            <p class="cv__muted">{{ work.context }}</p>
+            <p>{{ work.summary }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+    </details>
+
+    <details id="education" open>
+      <summary><h2 class="cv__heading"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Education</h2></summary>
+      <ol class="cv__timeline">
+        {% for course in cv.education %}
+          <li>
+            <div class="cv__entry"><h3>{{ course.title }}</h3><span class="cv__dates">{{ course.dates }}</span></div>
+            <p class="cv__muted">{{ course.institution }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </details>
+  </article>
+
+  <aside class="cv__profile" aria-label="Profile">
+    <img class="cv__photo" src="{{ site.author.avatar | relative_url }}" alt="{{ cv.name }}">
+
+    <h2>Contact</h2>
+    <ul class="cv__list">
+      {% for item in cv.contact %}
+        <li>
+          <i class="fa-fw {{ item.icon }}" aria-hidden="true"></i>
+          {% if item.url %}<a href="{{ item.url }}">{{ item.label }}</a>{% else %}{{ item.label }}{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+
+    <h2>Skills</h2>
+    <ul class="cv__list">
+      {% for skill in cv.skills %}<li>{{ skill }}</li>{% endfor %}
+    </ul>
+
+    <h2>Languages</h2>
+    <ul class="cv__list">
+      {% for language in cv.languages %}
+        <li>{{ language.name }} <span class="cv__muted">({{ language.level }})</span></li>
+      {% endfor %}
+    </ul>
+  </aside>
+
+  <nav class="cv__menu" aria-label="CV sections">
+    <h2>On this page</h2>
+    <ul class="cv__list">
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#selected-work">Selected work</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+  </nav>
+</div>

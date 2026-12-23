@@ -48,6 +48,8 @@ include:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+exclude:
+  - GLOSSARY.md
 
 # Plugins (previously gems:)
 plugins:
@@ -74,7 +76,7 @@ author:
       url: "https://www.github.com/ibanFR"
     - label: "Linkedin"
       icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/iván-fernández-rojo-a0987247"
+      url: "https://www.linkedin.com/in/ivan-fernandez-rojo"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/Iban_FR/"
@@ -89,7 +91,7 @@ footer:
       url: "https://www.github.com/ibanFR"
     - label: "Linkedin"
       icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/iván-fernández-rojo-a0987247"
+      url: "https://www.linkedin.com/in/ivan-fernandez-rojo"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://twitter.com/Iban_FR"

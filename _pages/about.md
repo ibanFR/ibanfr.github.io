@@ -3,12 +3,12 @@ permalink: /about/
 title: "About"
 ---
 
-I'm a passionate Software Engineer with over 17 years of hands-on experience in software development, specializing in
+I'm a passionate Software Engineer with hands-on experience in software development since 2007, specializing in
 Software Architecture, Behavior-Driven Development (BDD), Domain-Driven Design (DDD), Test-Driven Development (TDD) and
 Continuous Delivery.
 
 Throughout my career, I've had the opportunity to shape and drive impactful software solutions. My expertise lies in
-leveraging the Java EE tech stack to architect and deliver robust, scalable software systems that meet business
+leveraging the Jakarta EE tech stack to architect and deliver robust, scalable software systems that meet business
 objectives and exceed client expectations.
 
 I'm deeply committed to fostering an environment of continuous learning and creative thinking, where teams can innovate
