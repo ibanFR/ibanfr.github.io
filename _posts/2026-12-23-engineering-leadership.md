@@ -1,5 +1,5 @@
 ---
-title: "Engineering leadership: the questions a team cannot settle alone"
+title: "Engineering leadership: the skills the research points to"
 date: 2026-12-23
 header:
   image: /assets/images/posts/engineering-leadership-header.jpg
@@ -8,239 +8,194 @@ categories:
   - Leadership
 tags:
   - Engineering Leadership
-  - Team Topologies
-  - DORA
+  - Engineering Management
+  - Research
 ---
 
-A good team can work out how to solve a problem. It can rarely decide on its own whether the problem is worth solving
-this year, how much money it may spend, which risks the business will accept, or where its own boundaries should lie.
-Those answers sit partly outside the team, and often outside engineering.
+Ask ten people what makes a good engineering leader and you will get ten lists. Many will sound a lot like the people
+who wrote them. It is more useful to compare many lists, made in different ways, and see what keeps coming back.
 
-**Engineering leadership** is the work of getting those questions answered well. There is no agreed definition of the
-term, so that is the one I use here. It explains why the role needs the skills it does, and why so much of the job
-happens in rooms where nobody writes code.
+This post compares fifteen sources. About twenty skills recur. Many have to do with people and communication, and
+technical knowledge is needed but may not set anyone apart. None of the sources settles which skill matters most.
 
-## Why the role exists
+## How the list was made
 
-Gregor Hohpe describes large companies as tall buildings. Strategy is set in the penthouse, the software is built in the
-engine room, and messages lose meaning on every floor in between. His [Architect
-Elevator](https://martinfowler.com/articles/architect-elevator.html) is about architects who ride between the two. I
-think the same gap exists for engineering as a whole. Someone has to explain to the board what a slow platform costs,
-and explain to a team why its favourite project has been stopped.
+By **engineering leadership** I mean guiding the people who build software, with or without a manager's title. The
+sources that describe it fall into three groups:
 
-The people at each end are not wrong, only partly informed. Will Larson makes this point about engineering executives.
-The CEO, their peers and their engineers each tell a different story, and [the stories are all valid and all
-incomplete](https://lethain.com/balancing-ceo-peers-engineering/). The leader's task is to merge them into one view that
-people can act on.
+- **Studies of software teams and companies.** These include Microsoft's study of [great engineering managers][Microsoft
+  study], Google's [Project Oxygen], DORA's work on [leadership][DORA leadership], an analysis of [116 practitioner
+  articles][Practitioner articles], and interviews in [Uruguay][Uruguay study] and with [agile leaders][Agile leaders].
+- **Studies of nearby roles.** Examples are the [US labour department's ratings][O*NET] for IT managers, a survey of
+  [information systems project managers][IS project managers], and lab experiments on [what good managers do][Good
+  manager].
+- **Frameworks and practitioners.** Among them are the [SFIA] skills framework, [Will Larson][Larson], [Camille
+  Fournier][Fournier] and [Marty Cagan][Cagan].
 
-This is not the same thing as management, though one person often does both.
+A skill made the list if at least three independent sources named it as something leaders do, and at least one of those
+was a study of software teams or companies. Work by the same organisation or authors counts as one source, so Google and
+DORA are counted together. The rule was tightened partway through, and sorting each source's wording into skills took
+interpretation. Someone else could draw the lines differently.
 
-> Management is not a promotion, management is a change of profession.
+## The skills
+
+The columns show how many of the fifteen sources name each skill. They show how widely a skill is recognised, **not how
+much it matters**. The names and the four groups are this post's own.
+
+| Group | Most sources (9 or more) | Around half (6 to 8) | Fewer (3 to 5) |
+|---|---|---|---|
+| People | | Relating to people as individuals, building a healthy team environment, developing people, delegating and enabling autonomy | Motivating and recognising people, hiring, encouraging experiments and learning, handling conflict |
+| Direction and connection | Communicating clearly and listening, working across team and business boundaries | Setting direction and aligning people to it | |
+| Delivery and judgement | Getting work delivered | Exercising judgement and deciding, understanding the technology | Upholding quality and technical standards, commercial and financial skill |
+| Conduct | | | Adapting under uncertainty, acting with integrity and fairness, taking accountability |
+
+### People
+
+At Microsoft, 563 people in software engineering rated fifteen qualities of a great manager out of ten. The top three
+were all about people: a positive working environment (9.05), growing talent (8.98) and enabling autonomy (8.91).
+
+**Developing people** means giving them work that stretches them, and feedback they can use. **Delegating** means
+handing over the problem and leaving the steps to them. Micromanagement is the bad habit that the practitioner articles
+warn about most often.
+
+**Relating to people** is less simple than it sounds. In the Microsoft study, building a relationship with team members,
+which includes taking an interest in their lives outside work, came last of the fifteen. It still scored 7.47. In [lab
+experiments][AI agents], the leaders who helped their teams most scored higher on social intelligence, and they asked
+more questions. Social intelligence is about reading people, which is not the same as being sociable. One [commercial
+study of chief technology officers][CTO study] even described them as interpersonally reserved.
+
+**Hiring** and **handling conflict** are named less often. That may say more about the studies than about the job. Some
+of them ask engineers what they see in a manager, and engineers may not see everything a manager does.
+
+### Direction and connection
+
+**Communication** is the most widely named skill, and listening is half of it. The US labour department rates active
+listening at 75 out of 100 for IT managers, just behind critical thinking at 78.
+
+**Setting direction** is telling people where the team is going and why, then checking that they agree. **Working across
+boundaries** is the same work facing outwards. The practitioners interviewed in Uruguay valued customer orientation in
+team leaders, but did not list it among the top skills for team members. That hints at what changes when someone starts
+to lead: more of the job is with people outside the team.
+
+### Delivery and judgement
+
+Leaders are still expected to **get work delivered**: to set priorities, clear obstacles and finish. [Larson] puts
+execution among his core skills, and warns that managers whose teams do not deliver will not stay managers for long.
+
+**Judgement** has been tested in an experiment, not only in surveys. When researchers [assigned managers to teams at
+random][Good manager] in a lab, skill at making economic decisions strongly predicted who would do well. These were not
+software teams, but few other skills here have been tested this way. An [earlier version of the study][Volunteers] adds
+a warning. People who put themselves forward to lead did worse than people chosen by lottery, partly because they
+overrated their own social skills.
+
+**Quality** and **commercial and financial skill** have thinner support. On quality, Microsoft's great managers coach
+engineers on things like reliability and leave the implementation to them. Money shows up mainly in job adverts: in one
+small study, about a quarter of [adverts for entry-level software project managers][Job adverts] asked for budget
+management.
+
+### Conduct
+
+These are the hardest to pin down. **Adapting under uncertainty** covers several related things, from changing course to
+working on a problem nobody has defined. **Accountability** means owning the result, including when things go wrong.
+**Integrity and fairness** may be closer to a value than a skill, but unfair treatment is among the bad habits the
+practitioner articles describe.
+
+## How much technical skill?
+
+Enough to judge the work, and to be trusted by the people doing it. In the Microsoft study, being technical came
+fourteenth of fifteen, with a score of 7.84. The authors draw the line clearly.
+
+> great engineering managers need a sufficient level of technical knowledge—not excellence
 >
-> <cite>Charity Majors on her site [The Engineer/Manager Pendulum]</cite>
+> <cite>Eirini Kalliamvakou and colleagues in [What Makes a Great Manager of Software Engineers?]</cite>
 
-Management is a job with direct reports. Leadership is something a person does, with or without them. Larson's [staff
-engineer archetypes](https://staffeng.com/guides/staff-archetypes/) include a "right hand" who works much like a senior
-leader but manages nobody. Tanya Reilly calls the unblocking, onboarding and aligning that hold a project together [glue
-work](https://noidea.dog/glue), and argues that it is technical leadership even when nobody rewards it as such.
+That does not make it optional. The same study found that software engineers care more about their manager's expertise
+than people in the five other fields it compared, such as finance and marketing. Google also lists technical skill among
+its ten manager behaviours. The best reading is that technical understanding gets a leader into the conversation, and
+other skills decide what happens next.
 
-## Five questions, five skills
+## How the mix changes with seniority
 
-The five skills below each answer one question. The pairing is mine, a way to think about the role rather than a tested
-model.
-
-| Question | Skill |
-|---|---|
-| Why this, and why now? | Strategic alignment |
-| With what money, people and time? | Budgeting and resource allocation |
-| Within which limits? | Risk and governance |
-| In what shape? | Team Topologies |
-| Who will be able to do this next year? | Mentoring |
-
-### Strategic alignment
-
-Teams make hundreds of small choices that no leader ever sees. They make them well when they know what the business is
-trying to do. Marty Cagan's case for [leading with context](https://www.svpg.com/product-leadership-is-hard/) rests on
-this: if you push decisions down to teams, you owe them the background they need to decide.
-
-Context also has to hold still for a while. DORA's [2024 report](https://dora.dev/research/2024/dora-report/) found that
-unstable priorities went with lower productivity and much higher burnout, and that strong leaders and good documentation
-did not cancel the effect. A leader who shields the team from every change of plan is treating a symptom. The more
-useful work is upstream, with the people who keep changing the plan.
-
-### Budgeting and resource allocation
-
-A budget is a strategy with numbers attached. If security matters but has no people and no time, then it does not matter
-yet, whatever the slides say.
-
-Part of the skill is translation. In Larson's experience, [finance asks
-engineering](https://lethain.com/measuring-engineering-organizations/) three things: how headcount compares with the
-plan, how vendor costs compare with the plan, and which costs can be capitalised. An engineer making the case for
-maintenance may never mention any of them, yet both sides are talking about money. Cloud and AI bills have made the
-overlap harder to ignore, because an engineer's design choice now shows up on an invoice. That is the idea behind
-[FinOps](https://www.finops.org/introduction/what-is-finops/), where engineering, finance and business teams share
-responsibility for what technology costs.
-
-The other part is choosing where not to spend. Martin Fowler separates [utility software from strategic
-software](https://www.martinfowler.com/bliki/UtilityVsStrategicDichotomy.html). Utility software should be bought, with
-the business adapting to the package. Strategic software sets the company apart and deserves real investment. He thinks
-few projects belong in the second group. When everything is called strategic, good engineers end up building a payroll
-system.
-
-### Risk and governance
-
-Every system carries risk. Governance decides who may accept it, and how much. The US standards body NIST gave the topic
-more weight in 2024, when its Cybersecurity Framework 2.0 made [Govern a function of its
-own](https://www.nist.gov/cyberframework/faqs), covering risk tolerance, roles and policy.
-
-The common mistake is to treat governance as a gate at the end. DORA found that approval by an outside board or senior
-manager [slowed delivery](https://dora.dev/capabilities/streamlining-change-approval/), and it found no evidence that
-such approval led to fewer failed changes. Heavy approval makes releases rarer and larger, and larger releases are
-harder to check. Peer review and automated checks can meet the same need while the work is still fresh.
-
-Google's [error budgets](https://sre.google/sre-book/embracing-risk/) show what a good limit looks like. The business
-agrees how much unreliability it can live with. While there is budget left, teams ship. When it runs out, they slow down
-and repair. An argument between departments becomes a number they agreed on in advance.
-
-### Team Topologies
-
-In 1968 Melvin Conway published a paper arguing that a system ends up looking like the organisation that built it.
-
-> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the
-> organization's communication structure.
->
-> <cite>Melvin E. Conway on his site [Conway's Law]</cite>
-
-Later research supports the idea. A study of matched pairs of software products found that [loosely coupled
-organisations built more modular software](https://ideas.repec.org/p/hbs/wpaper/08-039.html) in every pair. My
-conclusion is that a reorganisation is an architecture decision, even when nobody in the room thinks of it as one.
-
-[Team Topologies](https://teamtopologies.com/key-concepts), by Matthew Skelton and Manuel Pais, gives leaders a
-vocabulary for this. It has four types of team and three ways for them to interact. Fowler sees its main insight as the
-attention it pays to [cognitive load](https://martinfowler.com/bliki/TeamTopologies.html): a team can only hold so much
-in its head, and a platform team earns its place by reducing that load for others. He also warns that the model
-simplifies, and its authors sell books and training on it. An org chart shows who reports to whom. It says little about
-who has to wait for whom, and the waiting is what customers feel.
-
-### Mentoring
-
-The first four skills shape the present. Mentoring decides who will be able to do the work later. Cagan calls developing
-people's skills the most important duty of anyone who manages people.
-
-The evidence is modest. A meta-analysis found that mentoring's effects on objective outcomes such as pay [were
-small](https://digitalcommons.usf.edu/psy_facpub/38/), and it covered workplaces in general, not software teams. The
-better argument is about dependency. When only one person understands the billing system, the company has a risk that no
-budget line shows. Mentoring spreads judgement as well as knowledge, and judgement is slow to grow and hard to hire.
-
-### What holds the five together
-
-Three broader abilities support all of these. **Technical credibility** lets a leader tell a hard problem from a badly
-framed one. It is needed but not enough: a study at Microsoft, one company, concluded that technical skills are [not
-what marks out a great engineering
-manager](https://www.microsoft.com/en-us/research/publication/what-makes-a-great-manager-of-software-engineers/).
-**Communication** carries meaning between floors of Hohpe's building. **Delegation** keeps the leader from becoming the
-bottleneck. It can fail [in two directions](https://lethain.com/ways-engineering-managers-get-stuck/), by holding on to
-everything or by handing work over and vanishing.
-
-## Where the influence reaches
-
-If the answers lie partly outside engineering, so does the job. Each part of the business holds something engineering
-needs, and needs something in return. The table is my own summary, and the rows on people and on sales and support have
-the least research behind them.
-
-| Area | What engineering brings | What it needs back |
-|---|---|---|
-| Executive strategy | What technology makes possible, and at what cost | Direction and stable priorities |
-| Product | Feasibility, trade-offs, cheaper alternatives | Customer problems and context |
-| Finance | Forecasts for people, vendors, cloud and AI | Budget limits and planning dates |
-| Security, legal and compliance | Controls and evidence built into delivery | A clear risk tolerance |
-| People and HR | Coaching, honest expectations, sane workloads | Hiring, levels and career paths |
-| Operations | Reliability targets | Incident and capacity data |
-| Sales and customer support | Realistic promises, fast fixes | What customers really struggle with |
-
-Product is where this matters most often. DORA cites industry data suggesting that [only about a third of proposed
-features](https://dora.dev/capabilities/customer-feedback/) improve the outcome they were meant to improve. If that is
-close to true, building the wrong thing efficiently is the most expensive habit a company can have. An engineering
-leader who only answers for delivery dates has left the larger question to someone else.
-
-### Influence is not authority
-
-Authority settles matters inside your own area. Nearly everything in the table falls outside it. A head of engineering
-cannot order finance to fund a migration or tell sales what to promise.
-
-What remains is trust. Hohpe treats it as [political
-capital](https://architectelevator.com/transformation/political-capital/), which is earned by keeping promises, spent on
-difficult changes, and easy to run out of. Larson's advice is to treat [your peers as your first
-team](https://lethain.com/first-team/), ahead of the people who report to you. That sounds disloyal until you see the
-alternative, where each department head fights for their own group and the company loses.
-
-Authority still has its place. Larson also argues that an [engineering strategy](https://lethain.com/eng-strategies/)
-has to be enforced. The balance shifts with scope: the wider the role, the more of it depends on influence.
+A study of [1,023 employees][Leadership strataplex] of a US government agency compared junior, middle and senior jobs.
+Senior jobs needed more of every kind of leadership skill. Business and strategic skills rose fastest, while thinking
+and communication skills mattered at every level. These were generalist staff rather than software engineers, so this is
+a clue and not a rule. It does suggest that leaders add new skills on top of the old ones instead of trading them in.
 
 ## What AI changes
 
-DORA's 2025 report describes AI as an amplifier.
+So far, AI seems to change the emphasis more than the list. DORA's [2025 report][DORA 2025] describes AI as an amplifier
+of an organisation's strengths and weaknesses. A LeadDev article on [which skills to invest in][LeadDev skills], based
+on three interviews, picks judgement, growing junior engineers, delegation, explaining decisions, and managing
+uncertainty. All five are already in the table.
 
-> AI's primary role is as an amplifier, magnifying an organization's existing strengths and weaknesses.
->
-> <cite>DORA on its site [State of AI-assisted Software Development 2025]</cite>
+The same article argues that as code gets cheaper to write, the harder parts of the job sit around it, such as deciding
+what is worth building and checking what AI produces. Hands-on work may be coming back too. In LeadDev's 2026 survey,
+[37% of engineering leaders][LeadDev skills] said they were doing more of it.
 
-That makes the five questions more pressing. If priorities are confused, a team with AI tools will build the wrong
-things sooner. If review is already the bottleneck, more code makes the queue longer.
+One early result is intriguing. In a [lab experiment][AI agents], people who led AI agents well also tended to lead
+human teams well.
 
-Claims about speed deserve care. In a [2025 trial](https://arxiv.org/abs/2507.09089), 16 experienced open-source
-developers were 19% slower with AI, while believing they had been faster. METR, the group behind the trial, [reported in
-2026](https://metr.org/blog/2026-02-24-uplift-update/) that its new data was too unreliable to settle the question,
-though it believes newer tools help more than those of early 2025. My own reading is that cheaper code moves the
-scarcity elsewhere, to choosing what to build, checking that it works, and answering for the risk. Liz de Moll reaches a
-similar view: AI can take over status updates, but [coaching, prioritisation and
-alignment](https://leaddev.com/management/long-live-the-engineering-manager) stay with people.
+## Can these skills be learned?
 
-## Where the picture gets less tidy
+On average, yes. A [review of 335 samples][Leadership training] found that leadership training improved what people
+learned, how they behaved at work and the results they got. It worked better when it included practice and feedback, and
+was spread over time.
 
-**Hands-on or hands-off?** Majors argues that you can only really improve at engineering or management at one time, yet
-the best front-line managers are never more than two or three years away from full-time technical work. Her answer is to
-swing between the two over a career. The right distance depends on the level, and there is no settled answer.
+Who gets the training matters too. In a [trial with production line supervisors][Supervisor training], the ones their
+managers were less keen to send became 12% more productive. Those most recommended for it gained nothing in
+productivity, though they were less likely to quit. Neither the review nor the trial was about software leaders, and the
+research for this post found no controlled study that was.
 
-**Speed or sustainability?** Fowler argues that [poor internal quality slows a team
-down](https://martinfowler.com/articles/is-quality-worth-cost.html) within weeks, though he relies on the opinion of
-developers he trusts. Tim Cochran and Carl Nygard accept that [some early debt is
-sensible](https://martinfowler.com/articles/bottlenecks-of-scaleups/01-tech-debt.html), as long as someone plans to pay
-it back. I read this as a difference in time horizon more than a real dispute.
+## How far to trust the list
 
-**Can the work be measured?** Only in part. The authors of the [SPACE
-framework](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/)
-argue that no single metric captures productivity. A leader still has to report something, and the simplest number to
-report is often the easiest one to game.
+- **Most of the evidence is what people say.** Surveys and interviews record what they value in a leader, which may not
+  be what works. Articles that practitioners publish also show what they like to be seen valuing. The Microsoft authors
+  say they did not test whether their fifteen qualities change results.
+- **The list has soft edges.** Sorting the same sources more than once moved some skills on or off it, which is why the
+  table gives ranges and not exact counts. A leader's own continuous learning just missed.
+- **Skills are not the whole story.** DORA found that teams with top-rated leaders still varied widely in performance.
+  At one large technology firm, managers with [better people skills][People skills] lost fewer people, but other results
+  did not consistently improve.
+- **Leadership may not belong to one person.** The agile leaders interviewed described it as something a team shares.
+- **Fashions change.** Larson argues that what the industry calls good management follows business conditions. He
+  advises a broad base of skills over a perfect fit for today.
 
-**How strong is the evidence?** Weaker than the confident tone of most leadership writing suggests. Much of the
-software-specific research cited here comes from DORA, a Google Cloud programme. Its surveys show what tends to go
-together, which is not proof of cause. Its own findings also limit the claim: teams with top-rated leaders [varied
-widely in performance](https://dora.dev/capabilities/transformational-leadership/), which DORA explains by saying that
-leaders also depend on good technical and product practices.
-
-The most relevant independent evidence comes from a study of one large high-tech company. People whose managers had
-strong people skills were [much less likely to
-leave](https://siepr.stanford.edu/publications/working-paper/people-management-skills-employee-attrition-and-manager-rewards),
-but [other results did not consistently
-improve](https://newsroom.haas.berkeley.edu/research/skilled-managers-boost-employee-retention-but-not-necessarily-productivity-study-finds/).
-
-That fits the picture of the role as indirect. A leader does not ship the software, and it is hard to say how much of a
-good result belongs to them. What they can affect is whether the team knew why the work mattered, had what it needed,
-understood the limits, was shaped to do the job, and was growing people who could do it again.
+That last point may be the most practical one. Few people will be strong in all of these, and none of the sources says a
+leader must be. The list works better as a set of questions. Which of these does my team already get from someone? Which
+does it get from nobody?
 
 ## Resources and inspiration
 
-- [The Architect Elevator: visiting the upper floors](https://martinfowler.com/articles/architect-elevator.html) by Gregor
-  Hohpe
-- [The Engineer/Manager Pendulum] by Charity Majors
-- [Being Glue](https://noidea.dog/glue) by Tanya Reilly
-- [Balancing your CEO, peers, and Engineering](https://lethain.com/balancing-ceo-peers-engineering/) by Will Larson
-- [Product Leadership Is Hard](https://www.svpg.com/product-leadership-is-hard/) by Marty Cagan
-- [Team Topologies: key concepts](https://teamtopologies.com/key-concepts) by Matthew Skelton and Manuel Pais
-- [DORA capabilities: transformational leadership](https://dora.dev/capabilities/transformational-leadership/)
-- [Google SRE book: Embracing Risk](https://sre.google/sre-book/embracing-risk/)
+- [What Makes a Great Manager of Software Engineers?] by Eirini Kalliamvakou, Christian Bird, Thomas Zimmermann, Andrew
+  Begel, Robert DeLine and Daniel M. German
+- [The research behind great managers][Project Oxygen] by Google re:Work
+- [What Characterizes a Software Leader?][Practitioner articles] by Murilo Coelho and colleagues
+- [What Makes Effective Leadership in Agile Software Development Teams?][Agile leaders] by Lucas Gren and Paul Ralph
+- [How Do You Identify a Good Manager?][Good manager] by Ben Weidmann, David Deming and colleagues
+- ["Good engineering management" is a fad][Larson] by Will Larson
+- [DORA capabilities: transformational leadership][DORA leadership]
 
-[The Engineer/Manager Pendulum]: https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/
-[Conway's Law]: https://www.melconway.com/Home/Conways_Law.html
-[State of AI-assisted Software Development 2025]: https://dora.dev/dora-report-2025/
+[Microsoft study]: https://www.microsoft.com/en-us/research/publication/what-makes-a-great-manager-of-software-engineers/
+[What Makes a Great Manager of Software Engineers?]: https://thomas-zimmermann.com/publications/files/kalliamvakou-tse-2018.pdf
+[Project Oxygen]: https://rework.withgoogle.com/intl/en/guides/following-the-data-the-research-behind-great-managers
+[DORA leadership]: https://dora.dev/capabilities/transformational-leadership/
+[DORA 2025]: https://dora.dev/dora-report-2025/
+[Practitioner articles]: https://arxiv.org/abs/2605.00191
+[Uruguay study]: https://doi.org/10.1109/CHASE.2015.30
+[Agile leaders]: https://arxiv.org/abs/2201.08058
+[O*NET]: https://www.onetonline.org/link/details/11-3021.00
+[IS project managers]: https://ideas.repec.org/a/igg/jitpm0/v10y2019i3p73-90.html
+[Good manager]: https://www.hks.harvard.edu/publications/how-do-you-identify-good-manager
+[Volunteers]: https://ideas.repec.org/p/nbr/nberwo/32699.html
+[AI agents]: https://arxiv.org/abs/2508.02966
+[Job adverts]: https://scitepress.org/publishedPapers/2024/126817/pdf/index.html
+[CTO study]: https://www.russellreynolds.com/en/insights/reports-surveys/inside-the-mind-of-the-cto
+[SFIA]: https://sfia-online.org/en/skillcode/9/PEMT
+[Larson]: https://lethain.com/good-eng-mgmt-is-a-fad/
+[Fournier]: https://www.oreilly.com/content/hallmarks-of-a-good-technical-leader/
+[Cagan]: https://www.svpg.com/product-leadership-is-hard/
+[Leadership strataplex]: https://doi.org/10.1016/j.leaqua.2007.01.005
+[LeadDev skills]: https://leaddev.com/leadership/5-skills-that-make-you-a-better-engineering-leader
+[Leadership training]: https://stars.library.ucf.edu/scopus2015/5360
+[Supervisor training]: https://ideas.repec.org/p/nbr/nberwo/31335.html
+[People skills]: https://siepr.stanford.edu/publications/working-paper/people-management-skills-employee-attrition-and-manager-rewards
