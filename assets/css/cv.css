@@ -171,9 +171,11 @@ ol.cv__timeline > li:last-child,
   margin-top: 1.5em;
 }
 
+/* Group names and skills stay smaller than the theme's 0.75em section titles. */
 .cv__profile .cv__group {
   margin: 1em 0 0.2em;
-  font-size: 0.8em;
+  font-size: 0.7em;
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -181,11 +183,12 @@ ol.cv__timeline > li:last-child,
   padding-left: 0.75em;
 }
 
-.cv__skills li {
+.cv__profile .cv__skills li {
   display: flex;
   align-items: baseline;
   gap: 0.5em;
   padding: 0.15em 0;
+  font-size: 0.7em;
 }
 
 .cv__skills i {
