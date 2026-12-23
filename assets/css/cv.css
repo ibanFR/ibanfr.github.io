@@ -283,3 +283,10 @@ the theme would give it a scrollbar of its own. Let it scroll with the page.
     overflow-y: visible;
   }
 }
+
+/* The theme hides the sidebar on paper; keep skills and languages. */
+@media print {
+  .cv .sidebar {
+    display: contents !important;
+  }
+}
