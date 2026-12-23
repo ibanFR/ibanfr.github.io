@@ -163,7 +163,7 @@ experience:
   - company: CODICE Technologies
     image: /assets/images/cv/codice-technologies.jpg
     roles:
-      - title: Programmer & Tester
+      - title: QA Engineer
         dates: Oct 2007 – Aug 2008
         summary: >-
           Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
