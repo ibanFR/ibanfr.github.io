@@ -8,7 +8,19 @@ summary: >-
   learning and improving.
 
 skills:
-  - name: Agentic Software Development
+  - name: Leadership
+    entries:
+      - name: Strategic Alignment
+        icon: fas fa-compass
+      - name: Tactical Execution
+        icon: fas fa-chess-knight
+      - name: Risk & Governance
+        icon: fas fa-scale-balanced
+      - name: Team Topologies
+        icon: fas fa-users-gear
+      - name: Mentoring
+        icon: fas fa-seedling
+  - name: Agentic Development
     entries:
       - name: Harness Engineering
         icon: fas fa-sliders
@@ -18,54 +30,52 @@ skills:
         icon: fas fa-wand-magic-sparkles
       - name: MCP
         icon: fas fa-plug
-  - name: Technical Agile Coaching
+  - name: Technical Coaching
     entries:
-      - name: Test-Driven Development
-        icon: fas fa-vial
       - name: Pair Programming
         icon: fas fa-user-group
-      - name: Continuous Delivery
-        icon: fas fa-rocket
-      - name: Mob Programming
+      - name: Ensemble Programming
         icon: fas fa-people-group
-      - name: Learning Hours
+      - name: Guided Learning Hours
         icon: fas fa-chalkboard-user
   - name: Lean Product Development
     entries:
-      - name: User Story Mapping
-        icon: fas fa-map
-      - name: Value Definition
-        icon: fas fa-gem
+      - name: Value Stream Mapping
+        icon: fas fa-diagram-project
+      - name: Roadmap Planning
+        icon: fas fa-timeline
+      - name: Systems Thinking
+        icon: fas fa-brain
+      - name: Continuous Improvement
+        icon: fas fa-arrow-trend-up
+  - name: Behavior-Driven Development
+    entries:
+      - name: Example Mapping
+        icon: fas fa-note-sticky
+      - name: Formulation
+        icon: fas fa-pen-to-square
+      - name: ATDD
+        icon: fas fa-list-check
   - name: Software Architecture
     entries:
       - name: Domain-Driven Design
         icon: fas fa-cubes
+      - name: Microservices
+        icon: fas fa-circle-nodes
       - name: C4 Model
         icon: fas fa-sitemap
-  - name: Behavior-Driven Development
-    entries:
-      - name: Discovery
-        icon: fas fa-magnifying-glass
-      - name: Formulation
-        icon: fas fa-pen-to-square
-      - name: Acceptance Test Automation
-        icon: fas fa-list-check
-  - name: Extreme Programming
-    entries:
-      - name: Refactoring
-        icon: fas fa-recycle
-      - name: Iteration Planning
-        icon: fas fa-calendar-days
-      - name: Feature Flags
-        icon: fas fa-flag
-  - name: Leadership
-    entries:
-      - name: Mentoring
-        icon: fas fa-seedling
-      - name: Product Strategy and Roadmap
-        icon: fas fa-route
+      - name: ADRs
+        icon: fas fa-file-lines
       - name: Engineering Standards
         icon: fas fa-ruler-combined
+  - name: Extreme Programming
+    entries:
+      - name: Test-Driven Development
+        icon: fas fa-vial
+      - name: Refactoring
+        icon: fas fa-recycle
+      - name: Continuous Delivery
+        icon: fas fa-rocket
 
 # "fill" is the length of the bar, in percent.
 languages:
@@ -73,7 +83,7 @@ languages:
     level: Native
     fill: 100
   - name: Basque
-    level: Native
+    level: C1
     fill: 100
   - name: English
     level: C1
