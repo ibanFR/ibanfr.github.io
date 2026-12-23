@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{%- assign cv = site.data.about -%}
+
+<div id="main" role="main" class="cv">
+  <div class="sidebar sticky">
+    {% include author-profile.html locale=site.locale %}
+
+    <div class="cv__profile">
+      <h2 class="nav__sub-title">Skills</h2>
+      {% for group in cv.skills %}
+        <h3 class="cv__group">{{ group.name }}</h3>
+        <ul class="cv__skills">
+          {% for skill in group.entries %}
+            <li><i class="fa-fw {{ skill.icon }}" aria-hidden="true"></i> <span>{{ skill.name }}</span></li>
+          {% endfor %}
+        </ul>
+      {% endfor %}
+
+      <h2 class="nav__sub-title">Languages</h2>
+      <ul class="cv__languages">
+        {% for language in cv.languages %}
+          <li>
+            <span>{{ language.name }}</span> <span class="cv__muted">{{ language.level }}</span>
+            <span class="cv__bar" aria-hidden="true"><span style="width: {{ language.fill }}%"></span></span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <article class="page">
+    <div class="page__inner-wrap">
+      <header class="cv__header">
+        <h1 id="page-title" class="cv__name">{{ cv.name }}</h1>
+        <p class="cv__role">{{ cv.role }}</p>
+      </header>
+
+      <section class="page__content">
+        <aside class="sidebar__right sticky">
+          <nav class="toc" aria-label="Table of contents">
+            <header><h4 class="nav__title"><i class="fas fa-file-alt" aria-hidden="true"></i> On this page</h4></header>
+            <ul class="toc__menu">
+              <li><a href="#about-me">About me</a></li>
+              <li><a href="#eclipse-foundation">Eclipse Foundation</a></li>
+              <li><a href="#samman-technical-coaching">Samman Technical Coaching</a></li>
+              {% for job in cv.experience %}
+                <li><a href="#{{ job.company | slugify }}">{{ job.company }}</a></li>
+              {% endfor %}
+              {% for place in cv.education %}
+                <li><a href="#{{ place.school | slugify }}">{{ place.school }}</a></li>
+              {% endfor %}
+            </ul>
+          </nav>
+        </aside>
+
+        <section id="about-me" class="cv__section">
+          <h2 class="cv__heading"><i class="fas fa-fw fa-user" aria-hidden="true"></i> About me</h2>
+          {{ cv.about_me | markdownify }}
+        </section>
+
+        {% include about-section.html title="Eclipse Foundation" image="/assets/images/about/eclipse-foundation.png" entries=cv.eclipse_foundation %}
+        {% include about-section.html title="Samman Technical Coaching" image="/assets/images/about/samman-technical-coaching.png" image_credit="Icon by Samman Technical Coaching, CC BY-SA 4.0" entries=cv.samman_technical_coaching %}
+        {% for job in cv.experience %}
+          {% include about-section.html title=job.company image=job.image icon=job.icon entries=job.roles %}
+        {% endfor %}
+        {% for place in cv.education %}
+          {% include about-section.html title=place.school image=place.image icon=place.icon entries=place.courses %}
+        {% endfor %}
+      </section>
+    </div>
+  </article>
+</div>

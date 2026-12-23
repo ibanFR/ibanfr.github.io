@@ -1,0 +1,292 @@
+/*
+Styles for the CV page (_layouts/about.html). Loaded only by that layout, from
+_includes/head.html. The page grid, author profile and table of contents are
+the theme's own. Colors mirror its default skin: text #3d4144, link/accent
+#2f7d95.
+*/
+.cv {
+  --cv-accent: #2f7d95;
+  --cv-line: #dfe3e5;
+  --cv-muted: #646769;
+}
+
+.cv__section ul,
+.cv__section ol,
+.cv__profile ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cv__section li,
+.cv__profile li {
+  margin: 0;
+}
+
+.cv__muted,
+.cv__role {
+  color: var(--cv-muted);
+}
+
+/* Header and sections */
+.cv__name {
+  margin: 0;
+}
+
+.cv__role {
+  margin: 0.25em 0 0;
+  font-size: 1.1em;
+}
+
+.cv__header {
+  padding: 0 1rem 1em;
+}
+
+.cv__section {
+  margin-top: 1em;
+  padding: 1rem;
+  border-radius: 6px;
+  scroll-margin-top: 1em;
+  transition: box-shadow 0.25s ease;
+}
+
+.cv__section:hover {
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
+}
+
+.cv .cv__heading {
+  display: flex; /* a long name wraps beside its icon, not below it */
+  gap: 0.3em;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 0.95em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cv__heading i {
+  margin-right: 0.25em;
+  color: var(--cv-accent);
+}
+
+/* An organization's own logo, as wide as the fa-fw icons. */
+.cv__heading img {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin-right: 0.25em;
+  object-fit: contain; /* a wide logo keeps its proportions */
+  border-radius: 3px;
+}
+
+.cv__section > p {
+  margin: 0.75em 0 0;
+  font-size: 0.9em;
+}
+
+/* Collapsible parts: chevron at the right, turned when closed. */
+.cv summary {
+  position: relative;
+  padding-right: 1.5em; /* room for the chevron */
+  cursor: pointer;
+  list-style: none;
+}
+
+.cv summary::-webkit-details-marker {
+  display: none;
+}
+
+.cv summary::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 0.35em);
+  right: 0.4em;
+  width: 0.5em;
+  height: 0.5em;
+  border: solid var(--cv-accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  transition: transform 0.25s ease;
+}
+
+.cv details:not([open]) > summary::after {
+  transform: rotate(-45deg);
+}
+
+/* Timeline: one unbroken line per section, one dot per entry. */
+.cv .cv__timeline {
+  margin: 1em 0 0 0.6em;
+  border-left: 2px solid var(--cv-accent);
+}
+
+.cv__timeline li {
+  position: relative;
+  padding: 0 0 1.5em 1.25em;
+}
+
+.cv__timeline li:last-child {
+  padding-bottom: 0.25em;
+}
+
+/* Centered on the line: half of the dot plus half of the 2px border. */
+.cv__timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.4em;
+  left: -6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--cv-accent);
+}
+
+.cv__timeline li h3 {
+  margin: 0;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+
+.cv__timeline p {
+  margin: 0.35em 0 0;
+  font-size: 0.85em;
+}
+
+.cv__dates {
+  display: inline-block;
+  margin-top: 0.4em;
+  padding: 0.1em 0.75em;
+  border: 1px solid var(--cv-accent);
+  border-radius: 1em;
+  color: var(--cv-accent);
+  font-size: 0.7em;
+}
+
+.cv__dates i {
+  margin-right: 0.25em;
+}
+
+/* Skills and languages, below the author profile */
+.cv__profile h2 {
+  margin-top: 1.5em;
+}
+
+/* Group names and skills stay smaller than the theme's 0.75em section titles. */
+.cv__profile .cv__group {
+  margin: 1em 0 0.2em;
+  font-size: 0.7em;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cv__profile .cv__skills {
+  padding-left: 0.75em;
+}
+
+.cv__profile .cv__skills li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  padding: 0.15em 0;
+  font-size: 0.7em;
+}
+
+.cv__skills i {
+  flex: none;
+  color: var(--cv-accent);
+}
+
+.cv__languages li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0.35em 0.25em;
+}
+
+.cv__bar {
+  flex: 0 0 100%;
+  height: 6px;
+  margin-top: 0.3em;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--cv-line);
+}
+
+.cv__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--cv-accent);
+}
+
+/* Smooth open and close. Browsers without ::details-content do it instantly. */
+@media (prefers-reduced-motion: no-preference) {
+  .cv {
+    interpolate-size: allow-keywords;
+  }
+
+  .cv details::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 0.3s ease, content-visibility 0.3s allow-discrete;
+  }
+
+  .cv details[open]::details-content {
+    height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv *,
+  .cv *::after {
+    transition: none !important;
+  }
+}
+
+/*
+Below the theme's sidebar breakpoint the author profile stays on top as on
+other pages, and skills and languages move after the CV.
+*/
+@media (max-width: 63.99em) {
+  .cv {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cv .sidebar {
+    display: contents;
+  }
+
+  .cv__profile {
+    order: 1;
+    padding: 0 1rem;
+  }
+}
+
+/* Long organization names stay on one line on a phone. */
+@media (max-width: 30em) {
+  .cv .cv__heading {
+    font-size: 0.85em;
+    letter-spacing: 0.04em;
+  }
+}
+
+/*
+With skills and languages the sidebar is taller than any usual window, where
+the theme would give it a scrollbar of its own. Let it scroll with the page.
+*/
+@media (min-width: 64em) {
+  .cv .sidebar.sticky {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+/* The theme hides the sidebar on paper; keep skills and languages. */
+@media print {
+  .cv .sidebar {
+    display: contents !important;
+  }
+}

@@ -1,0 +1,188 @@
+# Content of the CV, the /about/ page, rendered by _layouts/about.html.
+name: Iván Fernández Rojo
+role: Software Engineer and Technical Coach
+
+# Markdown, one paragraph per block.
+about_me: |
+  I’m a passionate Software Engineer with hands-on experience in software development since 2007, specializing in
+  Software Architecture, Behavior-Driven Development (BDD), Domain-Driven Design (DDD), Test-Driven Development (TDD)
+  and Continuous Delivery.
+
+  Throughout my career, I’ve had the opportunity to shape and drive impactful software solutions. My expertise lies in
+  leveraging the Jakarta EE tech stack to architect and deliver robust, scalable software systems that meet business
+  objectives and exceed client expectations.
+
+  I’m deeply committed to fostering an environment of continuous learning and creative thinking, where teams can
+  innovate and explore new possibilities. I believe in empowering individuals to unleash their full potential and
+  achieve collective success.
+
+skills:
+  - name: Engineering Leadership
+    entries:
+      - name: Strategic Alignment
+        icon: fas fa-compass
+      - name: Risk & Governance
+        icon: fas fa-scale-balanced
+      - name: Budgeting & Resource Allocation
+        icon: fas fa-coins
+      - name: Team Topologies
+        icon: fas fa-users-gear
+      - name: Mentoring
+        icon: fas fa-seedling
+  - name: Agentic Development
+    entries:
+      - name: Harness Engineering
+        icon: fas fa-sliders
+      - name: Progressive Disclosure
+        icon: fas fa-layer-group
+      - name: Agent Loops
+        icon: fas fa-rotate
+      - name: MCP
+        icon: fas fa-plug
+  - name: Technical Coaching
+    entries:
+      - name: Pair Programming
+        icon: fas fa-user-group
+      - name: Ensemble Programming
+        icon: fas fa-people-group
+      - name: Guided Learning Hours
+        icon: fas fa-chalkboard-user
+  - name: Lean Product Development
+    entries:
+      - name: Value Stream Mapping
+        icon: fas fa-diagram-project
+      - name: Roadmap Planning
+        icon: fas fa-timeline
+      - name: Systems Thinking
+        icon: fas fa-brain
+      - name: Continuous Improvement
+        icon: fas fa-arrow-trend-up
+  - name: Behavior-Driven Development
+    entries:
+      - name: Requirement Workshops
+        icon: fas fa-note-sticky
+      - name: Formulation
+        icon: fas fa-pen-to-square
+      - name: ATDD
+        icon: fas fa-list-check
+  - name: Software Architecture
+    entries:
+      - name: Domain-Driven Design
+        icon: fas fa-cubes
+      - name: Microservices
+        icon: fas fa-circle-nodes
+      - name: Domain Modelling
+        icon: fas fa-sitemap
+      - name: Architecture Decision Records
+        icon: fas fa-file-lines
+      - name: Coding Standards
+        icon: fas fa-ruler-combined
+  - name: Extreme Programming
+    entries:
+      - name: Test-Driven Development
+        icon: fas fa-vial
+      - name: Refactoring
+        icon: fas fa-recycle
+      - name: Continuous Delivery
+        icon: fas fa-rocket
+
+# "fill" is the length of the bar, in percent.
+languages:
+  - name: Spanish
+    level: Native
+    fill: 100
+  - name: Basque
+    level: C1
+    fill: 100
+  - name: English
+    level: C1
+    fill: 100
+  - name: French
+    level: Basic
+    fill: 25
+
+# Timeline sections, in page order. Roles show a range; published work and education show when it came out or finished.
+eclipse_foundation:
+  - title: Skillwell Simulate Case Study
+    url: https://jakarta.ee/case-studies/skillwell/
+    dates: Jul 2026
+    context: Jakarta EE
+    summary: How our team built an enterprise learning simulation platform on Jakarta EE.
+
+samman_technical_coaching:
+  - title: Semantic Release Learning Hour
+    url: https://sammancoaching.org/learning_hours/devops/semantic_release.html
+    dates: Dec 2025
+    context: Author
+    summary: Teaches semantic versioning and automated releases through a hands-on kata.
+
+# Most recent first. Each company is a section of its own, with its logo (image) or a Font Awesome icon (icon).
+experience:
+  - company: Skillwell
+    image: /assets/images/about/skillwell.png
+    roles:
+      - title: Director of Software Engineering
+        dates: May 2022 – Present
+        summary: >-
+          Leads architecture from design to delivery and manages multiple development teams. Shapes product strategy and
+          roadmap with business and product owners. Coaches and mentors across Development, UX, QA, Infrastructure and
+          DevOps.
+      - title: Lead Software Engineer
+        dates: Apr 2021 – May 2022
+        summary: >-
+          Led a team delivering new business functionality. Set engineering standards and best practices, and contributed
+          to roadmap planning.
+      - title: Senior Software Engineer
+        dates: Mar 2017 – Mar 2021
+        summary: >-
+          Designed and built the simulation platform full stack, with automated unit and integration tests and continuous
+          integration.
+  - company: Gfi Norte
+    image: /assets/images/about/gfi-norte.png
+    roles:
+      - title: Senior Software Engineer
+        dates: Jul 2015 – Mar 2017
+        summary: >-
+          Developed the procedure management engine for the Basque Government's public finance system, with test
+          automation in FitNesse and Selenium.
+  - company: SXR Software
+    image: /assets/images/about/sxr-software-designers.jpg
+    roles:
+      - title: Senior Software Engineer
+        dates: Oct 2012 – Jul 2015
+        summary: >-
+          Built energy-measurement and messaging systems, and maintained a refrigeration-monitoring application.
+  - company: Bilbomatica
+    image: /assets/images/about/bilbomatica.png
+    roles:
+      - title: Software Engineer
+        dates: Sep 2008 – Oct 2012
+        summary: >-
+          Developed Java EE applications for the Basque Government, plus Metaposta, a digital mailbox and document
+          strongbox.
+  - company: CODICE Technologies
+    image: /assets/images/about/codice-technologies.jpg
+    roles:
+      - title: QA Engineer
+        dates: Oct 2007 – Aug 2008
+        summary: >-
+          Developed and tested resource-planning software, and deployed it at Madrid, Gran Canaria and Tenerife Norte
+          airports.
+
+# In page order. Each school is a section of its own, like the companies, with its newest qualification first.
+education:
+  - school: University of the Basque Country
+    image: /assets/images/about/university-of-the-basque-country.png
+    courses:
+      - title: Ingeniero Técnico en Informática de Sistemas
+        dates: Jun 2007
+        context: UPV/EHU
+  - school: Official School of Languages
+    image: /assets/images/about/heoi.png
+    courses:
+      - title: C1 Certificate in Basque Language
+        dates: Jun 2020
+        context: HEOI Getxo
+      - title: C1 Certificate in Advanced English
+        dates: Jun 2017
+        context: HEOI Getxo
