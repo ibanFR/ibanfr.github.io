@@ -1,34 +1,26 @@
 /*
 Styles for the /cv/ page (_layouts/cv.html). Loaded only by that layout, from
-_includes/head.html. Colors mirror the theme's default skin: text #3d4144,
-link/accent #2f7d95.
+_includes/head.html. The page grid, author profile and table of contents are
+the theme's own. Colors mirror its default skin: text #3d4144, link/accent
+#2f7d95.
 */
 .cv {
   --cv-accent: #2f7d95;
   --cv-tint: #eaf2f4;
   --cv-line: #dfe3e5;
   --cv-muted: #646769;
-
-  display: grid;
-  gap: 1.5em;
-  max-width: 1280px;
-  margin: 2em auto;
-  padding: 0 1em;
 }
 
-/* The theme clears #main with ::after, which would become an extra grid item. The id is needed to override it. */
-#main.cv::after {
-  content: none;
-}
-
-.cv ul,
-.cv ol {
+.cv__section ul,
+.cv__section ol,
+.cv__profile ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.cv li {
+.cv__section li,
+.cv__profile li {
   margin: 0;
 }
 
@@ -47,8 +39,8 @@ link/accent #2f7d95.
   font-size: 1.1em;
 }
 
-.cv__body header {
-  padding: 0 1rem;
+.cv__header {
+  padding: 0 1rem 1em;
 }
 
 .cv__section {
@@ -63,8 +55,10 @@ link/accent #2f7d95.
   box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
 }
 
-.cv__heading {
+.cv .cv__heading {
   margin: 0;
+  padding: 0;
+  border: 0;
   font-size: 0.95em;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -119,8 +113,8 @@ link/accent #2f7d95.
   padding: 0 0 1.5em 1.25em;
 }
 
-.cv ul.cv__timeline > li:last-child,
-.cv ol.cv__timeline > li:last-child,
+ul.cv__timeline > li:last-child,
+ol.cv__timeline > li:last-child,
 .cv__timeline > ol:last-child > li:last-child {
   padding-bottom: 0.25em;
 }
@@ -173,25 +167,9 @@ link/accent #2f7d95.
   margin-right: 0.25em;
 }
 
-/* Profile column */
-.cv__profile,
-.cv__menu {
-  font-size: 0.8em;
-}
-
+/* Skills and languages, below the author profile */
 .cv__profile h2 {
-  margin: 1.75em 0 0.5em;
-  font-size: 1em;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.cv__photo {
-  display: block;
-  width: 130px;
-  height: 130px;
-  border-radius: 50%;
-  object-fit: cover;
+  margin-top: 1.5em;
 }
 
 .cv__rows li {
@@ -238,67 +216,6 @@ link/accent #2f7d95.
   background: var(--cv-accent);
 }
 
-/* Section menu: a toggle on small screens, a box on wide ones. */
-.cv__menu-toggle,
-.cv__menu-box {
-  overflow: hidden;
-  border: 1px solid var(--cv-accent);
-  border-radius: 6px;
-}
-
-.cv__menu-box {
-  display: none;
-}
-
-.cv__menu summary,
-.cv__menu h2 {
-  margin: 0;
-  padding: 0.6em 0.9em;
-  background: var(--cv-accent);
-  color: #fff;
-  font-size: 1em;
-  font-weight: bold;
-  line-height: 1.5;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.cv__menu summary::after {
-  right: 1em;
-  border-color: #fff;
-}
-
-/* Inset, because the box clips an outline drawn outside it. */
-.cv__menu summary:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: -4px;
-}
-
-.cv__menu li + li {
-  border-top: 1px solid var(--cv-line);
-}
-
-.cv__menu a {
-  display: block;
-  padding: 0.6em 0.9em;
-  color: inherit;
-  text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  transition: background-color 0.2s ease;
-}
-
-.cv__menu a:hover,
-.cv__menu a:focus-visible {
-  background: var(--cv-tint);
-  color: var(--cv-accent);
-}
-
-.cv__menu a:focus-visible {
-  outline: 2px solid var(--cv-accent);
-  outline-offset: -3px;
-}
-
 /* Smooth open and close. Browsers without ::details-content do it instantly. */
 @media (prefers-reduced-motion: no-preference) {
   .cv {
@@ -323,43 +240,22 @@ link/accent #2f7d95.
   }
 }
 
-/* Phones read the CV first, then the profile; wider screens put it on the left. */
-@media (min-width: 48em) {
+/*
+Below the theme's sidebar breakpoint the author profile stays on top as on
+other pages, and skills and languages move after the CV.
+*/
+@media (max-width: 63.99em) {
   .cv {
-    grid-template-columns: 210px minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
   }
 
-  .cv__menu {
-    grid-column: 1 / -1;
+  .cv .sidebar {
+    display: contents;
   }
 
   .cv__profile {
     order: 1;
-  }
-
-  .cv__body {
-    order: 2;
-  }
-}
-
-@media (min-width: 64em) {
-  .cv {
-    grid-template-columns: 230px minmax(0, 1fr) 200px;
-  }
-
-  .cv__menu {
-    grid-column: auto;
-    order: 3;
-    position: sticky;
-    top: 1em;
-    align-self: start;
-  }
-
-  .cv__menu-toggle {
-    display: none;
-  }
-
-  .cv__menu-box {
-    display: block;
+    padding: 0 1rem;
   }
 }

@@ -7,16 +7,6 @@ summary: >-
   through Domain-Driven Design, Behavior-Driven Development and Extreme Programming, and I coach engineers to keep
   learning and improving.
 
-contact:
-  - label: Getxo, Spain
-    icon: fas fa-location-dot
-  - label: ibanFR
-    icon: fab fa-github
-    url: https://www.github.com/ibanFR
-  - label: ivan-fernandez-rojo
-    icon: fab fa-linkedin
-    url: https://www.linkedin.com/in/ivan-fernandez-rojo
-
 skills:
   - name: Agentic Delivery
     icon: fas fa-robot
