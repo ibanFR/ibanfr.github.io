@@ -21,14 +21,18 @@ skills:
     entries:
       - name: Strategic Alignment
         icon: fas fa-compass
+      - name: Organizational Change
+        icon: fas fa-shuffle
+      - name: Product Development
+        icon: fas fa-lightbulb
       - name: Risk & Governance
         icon: fas fa-scale-balanced
-      - name: Budgeting & Resource Allocation
+      - name: Delivery Performance
+        icon: fas fa-gauge-high
+      - name: People Management
+        icon: fas fa-users
+      - name: Budgeting & Staffing
         icon: fas fa-coins
-      - name: Team Topologies
-        icon: fas fa-users-gear
-      - name: Mentoring
-        icon: fas fa-seedling
   - name: Agentic Development
     entries:
       - name: Harness Engineering
