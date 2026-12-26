@@ -79,12 +79,12 @@ skills:
         icon: fas fa-cubes
       - name: Microservices
         icon: fas fa-circle-nodes
-      - name: Domain Modelling
+      - name: C4 Model
         icon: fas fa-sitemap
       - name: Architecture Decision Records
         icon: fas fa-file-lines
       - name: Coding Standards
-        icon: fas fa-ruler-combined
+        icon: fas fa-code
   - name: Extreme Programming
     entries:
       - name: Test-Driven Development
