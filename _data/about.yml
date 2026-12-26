@@ -49,16 +49,22 @@ skills:
         icon: fas fa-people-group
       - name: Guided Learning Hours
         icon: fas fa-chalkboard-user
-  - name: Lean Product Development
+  - name: Lean Software Development
     entries:
-      - name: Value Stream Mapping
-        icon: fas fa-diagram-project
-      - name: Roadmap Planning
-        icon: fas fa-timeline
+      - name: Eliminate Waste
+        icon: fas fa-scissors
+      - name: Build Quality In
+        icon: fas fa-shield-halved
+      - name: Amplify Learning
+        icon: fas fa-graduation-cap
+      - name: Defer Commitment
+        icon: fas fa-hourglass-half
+      - name: Deliver Fast
+        icon: fas fa-truck-fast
+      - name: Empowering Teams
+        icon: fas fa-handshake-angle
       - name: Systems Thinking
         icon: fas fa-brain
-      - name: Continuous Improvement
-        icon: fas fa-arrow-trend-up
   - name: Behavior-Driven Development
     entries:
       - name: Requirement Workshops
