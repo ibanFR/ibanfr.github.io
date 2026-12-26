@@ -77,7 +77,7 @@ skills:
     entries:
       - name: Domain-Driven Design
         icon: fas fa-cubes
-      - name: Microservices
+      - name: Enterprise Application Patterns
         icon: fas fa-circle-nodes
       - name: C4 Model
         icon: fas fa-sitemap
