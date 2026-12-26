@@ -87,12 +87,18 @@ skills:
         icon: fas fa-code
   - name: Extreme Programming
     entries:
+      - name: Iteration Planning
+        icon: fas fa-calendar-days
       - name: Test-Driven Development
         icon: fas fa-vial
       - name: Refactoring
         icon: fas fa-recycle
       - name: Continuous Delivery
         icon: fas fa-rocket
+      - name: Rapid Feedback
+        icon: fas fa-bolt
+      - name: Continuous Improvement
+        icon: fas fa-arrow-trend-up
 
 # "fill" is the length of the bar, in percent.
 languages:
