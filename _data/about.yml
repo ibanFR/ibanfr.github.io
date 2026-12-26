@@ -45,9 +45,7 @@ skills:
         icon: fas fa-plug
   - name: Technical Coaching
     entries:
-      - name: Pair Programming
-        icon: fas fa-user-group
-      - name: Ensemble Programming
+      - name: Pair/Ensemble Programming
         icon: fas fa-people-group
       - name: Guided Learning Hours
         icon: fas fa-chalkboard-user
