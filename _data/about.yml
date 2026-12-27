@@ -69,20 +69,6 @@ skills:
         icon: fas fa-code
       - name: C4 Model
         icon: fas fa-sitemap
-  - name: Extreme Programming
-    entries:
-      - name: Iteration Planning
-        icon: fas fa-calendar-days
-      - name: Test-Driven Development
-        icon: fas fa-vial
-      - name: Refactoring
-        icon: fas fa-recycle
-      - name: Continuous Delivery
-        icon: fas fa-rocket
-      - name: Rapid Feedback
-        icon: fas fa-bolt
-      - name: Continuous Improvement
-        icon: fas fa-arrow-trend-up
   - name: Lean Software Development
     entries:
       - name: Build Quality In
@@ -99,6 +85,22 @@ skills:
         icon: fas fa-handshake-angle
       - name: Systems Thinking
         icon: fas fa-brain
+  - name: Extreme Programming
+    entries:
+      - name: Iteration Planning
+        icon: fas fa-calendar-days
+      - name: Test-Driven Development
+        icon: fas fa-vial
+      - name: Refactoring
+        icon: fas fa-recycle
+      - name: Rapid Feedback
+        icon: fas fa-bolt
+      - name: Continuous Delivery
+        icon: fas fa-rocket
+      - name: Deployment Automation
+        icon: fas fa-gears
+      - name: Continuous Improvement
+        icon: fas fa-arrow-trend-up
 
 # "fill" is the length of the bar, in percent.
 languages:
